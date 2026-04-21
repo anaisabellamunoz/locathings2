@@ -1,0 +1,117 @@
+ /* General Styling */
+body {
+  font-family: 'Inter', sans-serif;
+  color: #2c3e50; /* Gris muy oscuro, casi negro, más suave a la vista */
+  line-height: 1.6;
+  background-color: #f4f7f6; /* Gris claro limpio para el fondo */
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Banner */
+.banner {
+  background: #001f3f; /* Azul Marino (Navy Blue) profundo */
+  color: #ffffff;
+  text-align: center;
+  padding: 80px 0;
+  border-bottom: 5px solid #a4b0be; /* Gris metálico */
+}
+
+.banner h1 { 
+  font-size: 45px; 
+  margin: 0; 
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.team-names { 
+  font-weight: 300; 
+  opacity: 0.9; 
+  margin-top: 10px; 
+  color: #dcdde1; /* Gris claro para los nombres */
+}
+
+/* Section Logic */
+.doc-section {
+  background: white;
+  padding: 40px;
+  margin-bottom: 30px;
+  border-radius: 12px; /* Un poco más redondeado para modernidad */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08); /* Sombra más suave y profesional */
+}
+
+.doc-section h2 {
+  color: #001f3f; /* Azul Marino para los títulos */
+  border-bottom: 2px solid #f1f2f6;
+  padding-bottom: 12px;
+  margin-top: 0;
+  font-weight: 600;
+}
+
+/* Mission Box */
+.mission-box {
+  background: #f8f9fa; /* Gris casi blanco */
+  border-left: 5px solid #001f3f; /* Acento en Azul Marino */
+  font-style: italic;
+  text-align: center;
+  color: #2f3640;
+}
+
+/* Capital Highlight Section */
+.capital-highlight {
+  background: #1e272e; /* Gris grafito oscuro (muy elegante) */
+  color: #ffffff;
+}
+
+.capital-highlight h2 { 
+  color: #ffffff; 
+  border-color: #3d3d3d; 
+}
+
+/* Cards Logic */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px;
+  border: 1px solid #e1e8ed;
+  border-radius: 10px;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: #001f3f; /* Cambia a azul al pasar el mouse */
+  background: #fdfdfd;
+  transform: translateY(-5px); /* Pequeño salto para que no sea simple */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 { 
+  margin-top: 0; 
+  color: #001f3f; /* Azul para resaltar los títulos de las cartas */
+  font-weight: 600;
+}
+
+/* Estilo para los ítems de lista si los usas */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+strong {
+  color: #001f3f;
+}
